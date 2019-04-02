@@ -1,0 +1,1 @@
+Lemon Photo is a pure java desktop application, it also can be run in command line mode, Lemon Photo can help to organize your photos into separate folder by taken date, the folder name will be date name which read from the EXIF information, and when you enable GPS settings, the folder name can be a address name also from EXIF information.
